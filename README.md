@@ -1,217 +1,89 @@
-<div align="center">
+<details>
+<summary><img width="100%" src="./assets/byte.svg" alt="Pruthviraj Motade • Software developer and applied AI • Tap Byte to play"><br><strong>Tap Byte for a 10-second coding challenge</strong></summary>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12c2e9,50:c471ed,100:f64f59&height=260&section=header&text=PRUTHVIRAJ%20MOTADE&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Crafting%20AI-powered%20%2F%20full-stack%20products%20that%20solve%20real%20problems&descAlignY=52&descAlign=50&descColor=ffffff" width="100%"/>
+### Byte’s first pull request
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=12C2E9&center=true&vCenter=true&width=780&lines=const+dev+%3D+%7B+role%3A+%22CE+Student+%40+VIT+Pune%22+%7D%3B;building+CureConnect+%F0%9F%8F%A5+and+AcadMe+%F0%9F%8E%93;national+hackathon+winner+%F0%9F%8F%86+techathon+2.0;patent+co-inventor+%C2%B7+3x+published+IEEE+author+%F0%9F%93%9D;250%2B+DSA+problems+solved+%E2%9A%A1;open+to+SWE+internships+%F0%9F%9A%80+let%27s+talk" alt="Typing SVG" />
-</a>
+I can move **right** or **down**. Starting in the top-left cell of a **3 × 3** grid, how many different paths take me to the bottom-right cell?
 
-<br/>
+<details>
+<summary>Reveal the answer</summary>
 
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS-f64f59?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://komarev.com/ghpvc/?username=pruthvimotade&color=c471ed&style=for-the-badge&label=VISITORS&labelColor=0d1117" alt="Profile views" />
-<a href="https://github.com/pruthvimotade?tab=followers"><img src="https://img.shields.io/github/followers/pruthvimotade?style=for-the-badge&color=12c2e9&labelColor=0d1117&logo=github" /></a>
-<a href="https://www.linkedin.com/in/pruthvimotade/"><img src="https://img.shields.io/badge/LinkedIn-connect-12c2e9?style=for-the-badge&logo=linkedin&logoColor=12c2e9&labelColor=0d1117" /></a>
+**6 paths.** Every route takes four moves. Choose which two of those moves go right, and the rest have to go down. That's 4 × 3 ÷ 2 = 6.
 
-<br/><br/>
+[See my solution for any grid size →](https://github.com/pruthvimotade/LeetCode_submissions/tree/main/0062-unique-paths/)
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</details>
+</details>
 
-</div>
+<p align="center">
+<a href="https://www.linkedin.com/in/pruthvimotade/"><b>LinkedIn</b></a>　·　
+<a href="https://leetcode.com/u/pruthviraj_motade/"><b>LeetCode</b></a>　·　
+<a href="https://github.com/pruthvimotade?tab=repositories"><b>Repositories</b></a>　·　
+<a href="mailto:pruthvimotade@gmail.com"><b>Email me</b></a>
+</p>
 
-<br/>
+I’m **Pruthviraj**, a Computer Engineering student at **VIT Pune** graduating in **2027**. I build full-stack applications and work on applied AI. At C-DAC, I’m using computer vision to turn dashcam footage into a searchable inventory of road infrastructure.
 
-## `01.` &nbsp;whoami
+One of my favourite projects started with a student’s question. *With my exam score, which colleges should I shortlist?* Our 24-hour prototype won **Best Solution in EdTech** at the **Techathon 2.0** national hackathon and grew into **AcadMe**.
 
-```py
-class Pruthviraj:
-    def __init__(self):
-        self.role        = "Computer Engineering Student @ VIT, Pune"
-        self.focus       = ["AI / ML", "Full-Stack Engineering", "Data Analytics"]
-        self.philosophy  = "Turn messy, real-world problems into clean, data-driven products"
-        self.building    = {
-            "CureConnect": "AI-powered, FHIR-compliant healthcare platform",
-            "AcadMe":      "AI-driven college & exam recommendation engine",
-        }
-        self.wins        = [
-            "🏆 Techathon 2.0 — National Hackathon Winner (Best Solution, EdTech)",
-            "📜 Co-inventor on a granted patent",
-            "📝 3 published research papers — IEEE Xplore",
-            "⚡ 250+ DSA problems solved — LeetCode · GFG · HackerRank",
-            "🎤 E-Cell Secretary — 1,200+ registrations across 15+ colleges",
-            "🧭 EPEC Coordinator — 2,000+ participants",
-            "🛠️ IBM DevOps Professional Certificate",
-        ]
-        self.status      = "open to SWE internships 🚀"
-        self.email       = "pruthvimotade@gmail.com"
+## Selected projects
 
-    def ask_me_about(self):
-        return ["Python", "React", "Node.js", "LLMs / RAG", "Data Pipelines"]
-```
+| Project | What I built |
+| :--- | :--- |
+| [**SkillifyAI ↗**](https://github.com/pruthvimotade/SkillifyAI) | A platform that assesses skills in official statistics, identifies gaps and recommends learning materials. `Next.js` `Express` `MongoDB` |
+| [**Last Mile Delivery Tracker ↗**](https://github.com/pruthvimotade/last-mile-delivery-tracker) | A delivery platform that estimates prices by zone and weight, assigns agents and tracks orders in real time. |
+| **AcadMe** | A mobile college and course recommender covering six entrance exam tracks, with a Gemini assistant for follow-up questions. `React Native` `Express` |
+| **CureConnect** | A FHIR-based health record platform combining video visits, document scanning and automated claims through CureClaim. `MERN` `WebRTC` `OCR` `LightGBM` |
+| [**Social Trend Radar ↗**](https://github.com/pruthvimotade/socialtrend-radar) | A dashboard for comparing trending videos, audio and hashtags across regions on YouTube Shorts and Instagram Reels. |
+| **Reddit sentiment analysis** | A Python pipeline that collected and classified **10,000+ comments** by sentiment and tone, then generated Excel dashboards. `NLTK` `TextBlob` `Pandas` |
 
-<br/>
+## LeetCode · [@pruthviraj_motade](https://leetcode.com/u/pruthviraj_motade/)
 
-<div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-</div>
+I’ve solved **250+ problems** across LeetCode, GeeksforGeeks and HackerRank. The dashboard below covers LeetCode alone.
 
-## `02.` &nbsp;stack
+<p align="center">
+<a href="https://leetcode.com/u/pruthviraj_motade/"><img width="80%" src="https://leetcard.jacoblin.cool/pruthviraj_motade?theme=dark&amp;ext=heatmap" alt="LeetCode rank, problems solved by difficulty and submission heatmap"></a>
+</p>
 
-<div align="center">
+**Browse my solutions**　[Arrays](https://github.com/pruthvimotade/LeetCode_submissions#array) · [Trees](https://github.com/pruthvimotade/LeetCode_submissions#tree) · [Sliding window](https://github.com/pruthvimotade/LeetCode_submissions#sliding-window) · [Dynamic programming](https://github.com/pruthvimotade/LeetCode_submissions#dynamic-programming) · [All topics ↗](https://github.com/pruthvimotade/LeetCode_submissions#leetcode-topics)
 
-**Languages**
-<br/>
-<img src="https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=12c2e9"/>
+<details>
+<summary><b>Recent submissions</b></summary>
+<p align="center"><img width="80%" src="https://leetcard.jacoblin.cool/pruthviraj_motade?theme=dark&amp;ext=activity" alt="Recent LeetCode submissions"></p>
+</details>
 
-**Frontend**
-<br/>
-<img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/React_Native-0d1117?style=for-the-badge&logo=react&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=12c2e9"/>
+<details>
+<summary><b>Contest rating history</b></summary>
+<p align="center"><img width="80%" src="https://leetcard.jacoblin.cool/pruthviraj_motade?theme=dark&amp;ext=contest" alt="LeetCode contest ratings when available"></p>
+</details>
 
-**Backend**
-<br/>
-<img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/Flask-0d1117?style=for-the-badge&logo=flask&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=12c2e9"/>
+## GitHub activity
 
-**Data & Infra**
-<br/>
-<img src="https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=12c2e9"/>
-<img src="https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=12c2e9"/>
+<a href="https://github.com/pruthvimotade?tab=overview"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pruthvimotade&amp;bg_color=090e1c&amp;color=b6a3ff&amp;line=65f5d4&amp;point=b6a3ff&amp;area=true&amp;area_color=5344ab&amp;hide_border=true&amp;hide_title=true" alt="Recent GitHub contributions"></a>
 
-**AI / ML**
-<br/>
-<img src="https://img.shields.io/badge/LLMs-c471ed?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/RAG-c471ed?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-c471ed?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/NLP-c471ed?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/OCR-c471ed?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/LightGBM-c471ed?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/Recommendation_Systems-c471ed?style=for-the-badge&labelColor=0d1117"/>
+<details>
+<summary><b>Contribution streaks</b></summary>
+<p align="center"><img width="80%" src="https://streak-stats.demolab.com/?user=pruthvimotade&amp;hide_border=true&amp;background=090E1C&amp;ring=65F5D4&amp;fire=B6A3FF&amp;currStreakLabel=65F5D4&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=B6A3FF&amp;dates=BFC5DA" alt="GitHub contribution streaks"></p>
+</details>
 
-**Security**
-<br/>
-<img src="https://img.shields.io/badge/JWT-f64f59?style=for-the-badge&logo=jsonwebtokens&logoColor=white&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/RBAC-f64f59?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/OAuth2-f64f59?style=for-the-badge&labelColor=0d1117"/>
+## Developer toolkit
 
-</div>
+| Area | Tools |
+| :--- | :--- |
+| Languages | Java · Python · TypeScript · JavaScript |
+| Frontend & mobile | React · React Native · Next.js · Tailwind CSS |
+| Backend & access | Node.js · Express · Flask · FastAPI · JWT · RBAC · OAuth 2.0 |
+| Data & infrastructure | MongoDB · PostgreSQL · MySQL · Docker · Git · Vercel |
+| Applied AI | YOLOv8 · OpenCV · LLMs · RAG · Prompt engineering · NLP · OCR · LightGBM · Recommender systems |
 
-<br/>
+## Research & leadership
 
-<div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-</div>
+- Co-authored **three papers published on IEEE Xplore** and co-invented **one granted patent**.
+- Helped bring in **1,200+ registrations from 15+ colleges** as E-Cell Secretary and coordinated events for **2,000+ participants** with EPEC.
+- Earned the **IBM DevOps Professional Certificate**.
 
-## `03.` &nbsp;things I've built
+---
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3>🏥 CureConnect</h3>
+**Open to software engineering internships** · [pruthvimotade@gmail.com](mailto:pruthvimotade@gmail.com)
 
-**AI-powered, FHIR-compliant unified EHR platform** connecting patients, doctors, hospitals, and insurers under one roof.
-
-- 🤖 Gemini-AI + LightGBM health assistant trained on 5,000+ patient records
-- 💳 **CureClaim** — automated insurance claims engine
-- 📹 Built-in WebRTC video consultations
-- 🧾 OCR pipeline for digitizing medical records
-
-`MERN` `WebRTC` `Gemini AI` `LightGBM` `OCR` `FHIR`
-
-</td>
-<td width="50%" valign="top">
-<h3>🎓 AcadMe</h3>
-
-**AI-driven college & course recommendation engine** spanning 6 major national entrance exams.
-
-- 📊 Ranking engine across JEE, MHT-CET, BITSAT, NEET, CAT, and LAW
-- 💬 Gemini AI chatbot for personalized decision support
-- 📱 Cross-platform mobile-first experience
-
-`React Native` `Express.js` `Gemini AI`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>📊 Reddit Sentiment & Tone Analysis</h3>
-
-**NLP pipeline analyzing 10,000+ scraped Reddit comments** for public-sentiment research.
-
-- 🕸️ Custom scraper + data-cleaning pipeline
-- 🧠 Sentiment & tone classification (NLTK, TextBlob)
-- 📈 Auto-generated Excel dashboards for reporting
-
-`Python` `NLTK` `TextBlob` `Pandas` `Matplotlib`
-
-</td>
-<td width="50%" valign="top">
-<h3>🏆 Techathon 2.0 — Winning Project</h3>
-
-**Best Solution award, EdTech domain**, built under a 24-hour national hackathon deadline.
-
-- ⚡ Rapid prototyping from problem statement to demo
-- 🥇 Judged best-in-domain against national competition
-- 🧩 Foundation for what later became AcadMe
-
-`Full-Stack` `Rapid Prototyping` `AI Integration`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-</div>
-
-## `04.` &nbsp;github, by the numbers
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=pruthvimotade&show_icons=true&hide_border=true&bg_color=0d1117&title_color=12c2e9&icon_color=c471ed&text_color=c9d1d9&count_private=true&include_all_commits=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pruthvimotade&layout=compact&hide_border=true&bg_color=0d1117&title_color=12c2e9&text_color=c9d1d9"/>
-
-<img src="https://streak-stats.demolab.com/?user=pruthvimotade&hide_border=true&background=0d1117&ring=c471ed&fire=f64f59&currStreakLabel=12c2e9&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c471ed&dates=8b949e"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pruthvimotade&bg_color=0d1117&color=c471ed&line=12c2e9&point=f64f59&hide_border=true&area=true&area_color=c471ed" width="98%"/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pruthvimotade/pruthvimotade/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pruthvimotade/pruthvimotade/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/pruthvimotade/pruthvimotade/output/github-snake-dark.svg" />
-</picture>
-
-<img src="https://github-profile-trophy.vercel.app/?username=pruthvimotade&theme=radical&no-frame=true&row=1&column=6&margin-w=8"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/><br/>
-
-😄 **he/him** &nbsp;·&nbsp; 🎓 **B.Tech Computer Engineering, VIT Pune (2023–2027)** &nbsp;·&nbsp; 📫 **pruthvimotade@gmail.com**
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=C471ED&center=true&vCenter=true&width=600&lines=thanks+for+scrolling+this+far+%E2%9C%A8;got+a+cool+problem%3F+let%27s+build+it+together" alt="footer typing" />
-</a>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f64f59,50:c471ed,100:12c2e9&height=140&section=footer" width="100%"/>
-
-</div>
+<img src="https://komarev.com/ghpvc/?username=pruthvimotade&amp;color=6254bd&amp;style=flat-square&amp;label=Profile+views" alt="Profile views"> <a href="https://github.com/pruthvimotade?tab=followers"><img src="https://img.shields.io/github/followers/pruthvimotade?style=flat-square&amp;color=65f5d4&amp;labelColor=141831&amp;label=Followers" alt="Followers"></a>　<sub>he/him · VIT Pune · 2023–2027</sub>
