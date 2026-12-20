@@ -120,7 +120,9 @@ I collected and cleaned **10,000+ comments**, classified sentiment and tone, and
 
 ## `05`　GitHub activity
 
-<a href="https://github.com/pruthvimotade?tab=overview"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pruthvimotade&amp;bg_color=090e1c&amp;color=b6a3ff&amp;line=65f5d4&amp;point=b6a3ff&amp;area=true&amp;area_color=5344ab&amp;hide_border=true&amp;hide_title=true" alt="Recent GitHub contributions"></a>
+[![Weekly commits across 11 repositories, 31 August to 20 December 2026](./assets/activity.svg)](https://github.com/pruthvimotade?tab=overview#js-contribution-activity)
+
+[Live contribution activity ↗](https://github.com/pruthvimotade?tab=overview#js-contribution-activity)　·　[Browse repositories ↗](https://github.com/pruthvimotade?tab=repositories)
 
 <details>
 <summary><b>Contribution streaks</b></summary>
