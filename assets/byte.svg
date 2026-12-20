@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 306" width="1080" height="306">
+<title>Pruthviraj Motade • Software developer and applied AI • Byte waves hello</title>
+<defs>
+<radialGradient id="night" cx="81%" cy="48%" r="69%"><stop stop-color="#352868"/><stop offset=".55" stop-color="#141831"/><stop offset="1" stop-color="#090e1c"/></radialGradient>
+<linearGradient id="ice" x2="0.4" y2="1"><stop stop-color="#fff"/><stop offset=".6" stop-color="#d6dbff"/><stop offset="1" stop-color="#9388ed"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b9c8ff" opacity=".24"/></pattern>
+<style>
+text{font-family:Menlo,Consolas,monospace;fill:#65f5d4}
+@keyframes float{50%{transform:translateY(-9px)}}
+@keyframes wave{0%,50%,100%{transform:rotate(0deg)}10%,30%{transform:rotate(23deg)}20%,40%{transform:rotate(-9deg)}}
+@keyframes blink{0%,43%,49%,100%{transform:scaleY(1)}46%{transform:scaleY(.1)}}
+@keyframes glow{50%{opacity:.2}}
+@media (prefers-reduced-motion:no-preference){.bot{animation:float 3s ease-in-out infinite}.hand{transform-origin:940px 194px;animation:wave 3.6s ease-in-out infinite}.eyes{transform-origin:864px 128px;animation:blink 4s infinite}.light{animation:glow 1.6s infinite}}
+</style></defs>
+<rect width="1080" height="306" rx="22" fill="url(#night)"/>
+<rect x="650" y="10" width="420" height="284" fill="url(#dots)"/>
+<g transform="translate(48 55)">
+<circle r="6" fill="#65f5d4" class="light"/><text x="18" y="6" font-size="16" letter-spacing="2">OPEN TO SWE INTERNSHIPS</text>
+<text y="97" style="font:700 62px Arial,sans-serif;letter-spacing:-2px;fill:#f6f7ff">Pruthviraj <tspan fill="#b6a3ff">Motade</tspan></text>
+<text y="143" font-size="23" style="fill:#d0d7f4">Software Developer · Applied AI</text>
+<text y="203" font-size="18">~/pruthvimotade <tspan fill="#b6a3ff">git:(main)</tspan> <tspan fill="white">$ hello, world</tspan><tspan class="light"> ▍</tspan></text></g>
+<ellipse cx="865" cy="268" rx="72" ry="7" fill="#090f23" opacity=".7"/>
+<g class="bot">
+<path d="M862 85V52" stroke="#c9c2ff" stroke-width="6"/><circle cx="862" cy="48" r="13" fill="#60ffdf" opacity=".2" class="light"/><circle cx="862" cy="48" r="7" fill="#60ffdf"/>
+<g class="hand" fill="url(#ice)"><path d="M912 204Q944 215 962 165" fill="none" stroke="#9a94f2" stroke-width="15"/><rect x="947" y="134" width="35" height="45" rx="17" transform="rotate(18 964 156)"/></g>
+<rect x="783" y="178" width="31" height="52" rx="15" fill="url(#ice)" transform="rotate(23 798 204)"/>
+<rect x="812" y="163" width="103" height="82" rx="36" fill="url(#ice)"/>
+<text x="863" y="220" text-anchor="middle" font-size="24" style="fill:#342872;font-weight:bold">&lt;/&gt;</text>
+<rect x="777" y="71" width="172" height="109" rx="46" fill="url(#ice)"/>
+<rect x="790" y="84" width="146" height="81" rx="34" fill="#0b1029"/>
+<g class="eyes" fill="#65f5d4"><rect x="821" y="109" width="15" height="25" rx="8"/><rect x="888" y="109" width="15" height="25" rx="8"/></g>
+<path d="M851 137q12 14 24 0" fill="none" stroke="#65f5d4" stroke-width="5" stroke-linecap="round"/>
+<text x="962" y="83" font-size="22" transform="rotate(-9 962 83)">hi!</text>
+</g></svg>
