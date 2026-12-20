@@ -1,63 +1,124 @@
-<details>
-<summary><img width="100%" src="./assets/byte.svg" alt="Pruthviraj Motade • Software developer and applied AI • Tap Byte to play"><br><strong>Tap Byte for a 10-second coding challenge</strong></summary>
-
-### Byte’s first pull request
-
-I can move **right** or **down**. Starting in the top-left cell of a **3 × 3** grid, how many different paths take me to the bottom-right cell?
-
-<details>
-<summary>Reveal the answer</summary>
-
-**6 paths.** Every route takes four moves. Choose which two of those moves go right, and the rest have to go down. That's 4 × 3 ÷ 2 = 6.
-
-[See my solution for any grid size →](https://github.com/pruthvimotade/LeetCode_submissions/tree/main/0062-unique-paths/)
-
-</details>
-</details>
+<img width="100%" src="./assets/byte.svg" alt="Pruthviraj Motade • Software Engineering and Applied AI • Byte says hi!">
 
 <p align="center">
-<a href="https://www.linkedin.com/in/pruthvimotade/"><b>LinkedIn</b></a>　·　
-<a href="https://leetcode.com/u/pruthviraj_motade/"><b>LeetCode</b></a>　·　
-<a href="https://github.com/pruthvimotade?tab=repositories"><b>Repositories</b></a>　·　
-<a href="mailto:pruthvimotade@gmail.com"><b>Email me</b></a>
+<a href="https://www.linkedin.com/in/pruthvimotade/"><img src="https://img.shields.io/badge/LinkedIn-Connect-52DBF5?style=for-the-badge&amp;labelColor=10132B" alt="LinkedIn"></a>
+<a href="mailto:pruthvimotade@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-CA97FF?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=10132B" alt="Email Pruthviraj"></a>
+<a href="https://github.com/pruthvimotade?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-FF86B8?style=for-the-badge&amp;logo=github&amp;labelColor=10132B" alt="Repositories"></a>
 </p>
 
-I’m **Pruthviraj**, a Computer Engineering student at **VIT Pune** graduating in **2027**. I build full-stack applications and work on applied AI. At C-DAC, I’m using computer vision to turn dashcam footage into a searchable inventory of road infrastructure.
+## `01`　Hey, I’m Pruthviraj
 
-One of my favourite projects started with a student’s question. *With my exam score, which colleges should I shortlist?* Our 24-hour prototype won **Best Solution in EdTech** at the **Techathon 2.0** national hackathon and grew into **AcadMe**.
+I’m a **Computer Engineering student at VIT Pune (2027)**. I like building software around questions people actually ask. Which colleges can I get into with this score? What happens when a delivery driver doesn’t respond? Those questions turned into two of the projects below.
 
-## Selected projects
+At **C-DAC**, I’m working on a different kind of search. I use Python, YOLOv8 and OpenCV to detect and track road assets in dashcam footage, then pair the detections with location data to build a searchable inventory.
 
-| Project | What I built |
-| :--- | :--- |
-| [**SkillifyAI ↗**](https://github.com/pruthvimotade/SkillifyAI) | A platform that assesses skills in official statistics, identifies gaps and recommends learning materials. `Next.js` `Express` `MongoDB` |
-| [**Last Mile Delivery Tracker ↗**](https://github.com/pruthvimotade/last-mile-delivery-tracker) | A delivery platform that estimates prices by zone and weight, assigns agents and tracks orders in real time. |
-| **AcadMe** | A mobile college and course recommender covering six entrance exam tracks, with a Gemini assistant for follow-up questions. `React Native` `Express` |
-| **CureConnect** | A FHIR-based health record platform combining video visits, document scanning and automated claims through CureClaim. `MERN` `WebRTC` `OCR` `LightGBM` |
-| [**Social Trend Radar ↗**](https://github.com/pruthvimotade/socialtrend-radar) | A dashboard for comparing trending videos, audio and hashtags across regions on YouTube Shorts and Instagram Reels. |
-| **Reddit sentiment analysis** | A Python pipeline that collected and classified **10,000+ comments** by sentiment and tone, then generated Excel dashboards. `NLTK` `TextBlob` `Pandas` |
+## `02`　Selected projects
 
-## LeetCode · [@pruthviraj_motade](https://leetcode.com/u/pruthviraj_motade/)
+<table>
+<tr><td width="50%" valign="top">
 
-I’ve solved **250+ problems** across LeetCode, GeeksforGeeks and HackerRank. The dashboard below covers LeetCode alone.
+<a href="https://github.com/pruthvimotade/last-mile-delivery-tracker"><img src="./assets/delivery.svg" width="100%" alt="Last Mile Delivery"></a>
 
-<p align="center">
-<a href="https://leetcode.com/u/pruthviraj_motade/"><img width="80%" src="https://leetcard.jacoblin.cool/pruthviraj_motade?theme=dark&amp;ext=heatmap" alt="LeetCode rank, problems solved by difficulty and submission heatmap"></a>
-</p>
+When a driver misses a **90-second** response window, the system reassigns the order and expands the search radius. Customers can track the delivery and see a quote based on zone and weight.
 
-**Browse my solutions**　[Arrays](https://github.com/pruthvimotade/LeetCode_submissions#array) · [Trees](https://github.com/pruthvimotade/LeetCode_submissions#tree) · [Sliding window](https://github.com/pruthvimotade/LeetCode_submissions#sliding-window) · [Dynamic programming](https://github.com/pruthvimotade/LeetCode_submissions#dynamic-programming) · [All topics ↗](https://github.com/pruthvimotade/LeetCode_submissions#leetcode-topics)
+<sub>Google Maps · Twilio · SMTP</sub>
 
-<details>
-<summary><b>Recent submissions</b></summary>
-<p align="center"><img width="80%" src="https://leetcard.jacoblin.cool/pruthviraj_motade?theme=dark&amp;ext=activity" alt="Recent LeetCode submissions"></p>
-</details>
+[View code ↗](https://github.com/pruthvimotade/last-mile-delivery-tracker)
 
-<details>
-<summary><b>Contest rating history</b></summary>
-<p align="center"><img width="80%" src="https://leetcard.jacoblin.cool/pruthviraj_motade?theme=dark&amp;ext=contest" alt="LeetCode contest ratings when available"></p>
-</details>
+</td>
+<td width="50%" valign="top">
 
-## GitHub activity
+<a href="https://github.com/pruthvimotade/SkillifyAI"><img src="./assets/skill.svg" width="100%" alt="SkillifyAI"></a>
+
+Learners take a role-specific assessment and get study material for the skills they missed. Trainers can review the evidence behind each result. A local Qwen model generates the questions.
+
+<sub>Next.js · Express · MongoDB · Ollama</sub>
+
+[View code ↗](https://github.com/pruthvimotade/SkillifyAI)
+
+</td></tr>
+<tr><td width="50%" valign="top">
+
+<img src="./assets/care.svg" width="100%" alt="CureConnect">
+
+Patients can digitize paper records and meet a doctor by video. The same platform connects hospitals and insurers through CureClaim, which automates insurance claims.
+
+<sub>FHIR · WebRTC · OCR · LightGBM</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./assets/acad.svg" width="100%" alt="AcadMe">
+
+How do you turn an exam score into a college shortlist? AcadMe ranks options across **six exam tracks** and lets students ask follow-up questions about colleges and courses.
+
+<sub>React Native · Express · Gemini</sub>
+
+</td></tr>
+<tr><td width="50%" valign="top">
+
+<a href="https://github.com/pruthvimotade/socialtrend-radar"><img src="./assets/radar.svg" width="100%" alt="Social Trend Radar"></a>
+
+Creators can switch regions to compare rising videos, hashtags and audio across Shorts and Reels, then use those trends to brainstorm their next post.
+
+<sub>React · TypeScript · Recharts</sub>
+
+[View code ↗](https://github.com/pruthvimotade/socialtrend-radar)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./assets/reddit.svg" width="100%" alt="Reddit Sentiment">
+
+I collected and cleaned **10,000+ comments**, classified sentiment and tone, and generated Excel dashboards so researchers could explore the results without running Python.
+
+<sub>Python · NLTK · TextBlob · Pandas</sub>
+
+</td></tr>
+</table>
+
+## `03`　My stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,python,ts,js&amp;theme=dark" alt="java, python, ts, js">
+
+**Web & mobile**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&amp;theme=dark" alt="react, nextjs, html, css, tailwind, vite">
+
+<sub>React · React Native · Next.js · HTML · CSS · Tailwind · Vite</sub>
+
+**APIs & databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,mongodb,postgres,mysql&amp;theme=dark" alt="nodejs, express, flask, fastapi, mongodb, postgres, mysql">
+
+<sub>Node.js · Express · Flask · FastAPI · MongoDB · PostgreSQL · MySQL</sub>
+
+**Applied AI & data**
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" height="44" alt="OpenCV">　<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="44" alt="Pandas">　<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="44" alt="Matplotlib">
+
+<sub>OpenCV · Pandas · Matplotlib · YOLOv8 · LightGBM · NLP · OCR · LLMs · RAG</sub>
+
+**Tools & deployment**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,postman,vscode&amp;theme=dark" alt="git, github, docker, vercel, postman, vscode">
+
+<sub>Git · GitHub · Docker · Vercel · Postman · VS Code</sub>
+
+</div>
+
+## `04`　Beyond the code
+
+- **National hackathon winner** · Our 24-hour prototype won Best Solution in EdTech at Techathon 2.0 and grew into AcadMe.
+- **Research** · I co-authored three papers published on IEEE Xplore and co-invented a granted patent.
+- **Leadership** · As E-Cell Secretary, I helped bring in 1,200+ registrations from 15+ colleges. As an EPEC coordinator, I helped run events for 2,000+ participants.
+- **Professional development** · IBM DevOps Professional Certificate.
+
+## `05`　GitHub activity
 
 <a href="https://github.com/pruthvimotade?tab=overview"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pruthvimotade&amp;bg_color=090e1c&amp;color=b6a3ff&amp;line=65f5d4&amp;point=b6a3ff&amp;area=true&amp;area_color=5344ab&amp;hide_border=true&amp;hide_title=true" alt="Recent GitHub contributions"></a>
 
@@ -65,22 +126,6 @@ I’ve solved **250+ problems** across LeetCode, GeeksforGeeks and HackerRank. T
 <summary><b>Contribution streaks</b></summary>
 <p align="center"><img width="80%" src="https://streak-stats.demolab.com/?user=pruthvimotade&amp;hide_border=true&amp;background=090E1C&amp;ring=65F5D4&amp;fire=B6A3FF&amp;currStreakLabel=65F5D4&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=B6A3FF&amp;dates=BFC5DA" alt="GitHub contribution streaks"></p>
 </details>
-
-## Developer toolkit
-
-| Area | Tools |
-| :--- | :--- |
-| Languages | Java · Python · TypeScript · JavaScript |
-| Frontend & mobile | React · React Native · Next.js · Tailwind CSS |
-| Backend & access | Node.js · Express · Flask · FastAPI · JWT · RBAC · OAuth 2.0 |
-| Data & infrastructure | MongoDB · PostgreSQL · MySQL · Docker · Git · Vercel |
-| Applied AI | YOLOv8 · OpenCV · LLMs · RAG · Prompt engineering · NLP · OCR · LightGBM · Recommender systems |
-
-## Research & leadership
-
-- Co-authored **three papers published on IEEE Xplore** and co-invented **one granted patent**.
-- Helped bring in **1,200+ registrations from 15+ colleges** as E-Cell Secretary and coordinated events for **2,000+ participants** with EPEC.
-- Earned the **IBM DevOps Professional Certificate**.
 
 ---
 

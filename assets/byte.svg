@@ -1,26 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 306" width="1080" height="306">
-<title>Pruthviraj Motade • Software developer and applied AI • Byte waves hello</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 400" width="1080" height="400">
+<title>Pruthviraj Motade • Software developer and applied AI • Byte says hi, waves and flips</title>
 <defs>
-<radialGradient id="night" cx="81%" cy="48%" r="69%"><stop stop-color="#352868"/><stop offset=".55" stop-color="#141831"/><stop offset="1" stop-color="#090e1c"/></radialGradient>
+<radialGradient id="night" cx="81%" cy="48%" r="69%"><stop stop-color="#493386"/><stop offset=".55" stop-color="#141831"/><stop offset="1" stop-color="#090e1c"/></radialGradient>
 <linearGradient id="ice" x2="0.4" y2="1"><stop stop-color="#fff"/><stop offset=".6" stop-color="#d6dbff"/><stop offset="1" stop-color="#9388ed"/></linearGradient>
 <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b9c8ff" opacity=".24"/></pattern>
+<linearGradient id="a"><stop stop-color="#3ceaff"/><stop offset=".52" stop-color="#ba8aff"/><stop offset="1" stop-color="#ff79ac"/></linearGradient>
 <style>
-text{font-family:Menlo,Consolas,monospace;fill:#65f5d4}
-@keyframes float{50%{transform:translateY(-9px)}}
-@keyframes wave{0%,50%,100%{transform:rotate(0deg)}10%,30%{transform:rotate(23deg)}20%,40%{transform:rotate(-9deg)}}
-@keyframes blink{0%,43%,49%,100%{transform:scaleY(1)}46%{transform:scaleY(.1)}}
-@keyframes glow{50%{opacity:.2}}
-@media (prefers-reduced-motion:no-preference){.bot{animation:float 3s ease-in-out infinite}.hand{transform-origin:940px 194px;animation:wave 3.6s ease-in-out infinite}.eyes{transform-origin:864px 128px;animation:blink 4s infinite}.light{animation:glow 1.6s infinite}}
-</style></defs>
-<rect width="1080" height="306" rx="22" fill="url(#night)"/>
-<rect x="650" y="10" width="420" height="284" fill="url(#dots)"/>
-<g transform="translate(48 55)">
-<circle r="6" fill="#65f5d4" class="light"/><text x="18" y="6" font-size="16" letter-spacing="2">OPEN TO SWE INTERNSHIPS</text>
-<text y="97" style="font:700 62px Arial,sans-serif;letter-spacing:-2px;fill:#f6f7ff">Pruthviraj <tspan fill="#b6a3ff">Motade</tspan></text>
-<text y="143" font-size="23" style="fill:#d0d7f4">Software Developer · Applied AI</text>
-<text y="203" font-size="18">~/pruthvimotade <tspan fill="#b6a3ff">git:(main)</tspan> <tspan fill="white">$ hello, world</tspan><tspan class="light"> ▍</tspan></text></g>
-<ellipse cx="865" cy="268" rx="72" ry="7" fill="#090f23" opacity=".7"/>
-<g class="bot">
+text{font-family:Arial,sans-serif;fill:white}
+.hand{transform-origin:940px 194px}.bot{transform-origin:864px 143px}.eyes{transform-origin:864px 120px}
+@keyframes act{
+0%,15%{transform:translateY(0)}
+21%{transform:translateY(-13px) rotate(6deg)}
+27%{transform:translateY(0)}
+33%,40%{transform:rotate(-10deg)}
+44%{transform:rotate(8deg)}
+48%{transform:rotate(0)}
+53%{transform:translateY(12px) scale(1.06,.88)}
+59%{transform:translateY(-30px) rotate(180deg)}
+65%{transform:translateY(4px) rotate(360deg) scale(1.08,.92)}
+68%{transform:translateY(-10px) rotate(360deg)}
+73%,82%{transform:rotate(360deg)}
+87%,95%{transform:translateY(12px) rotate(351deg)}
+100%{transform:rotate(360deg)}}
+@keyframes wave{0%,6%,12%,18%,68%,76%,100%{transform:rotate(0)}3%,9%,15%,72%{transform:rotate(31deg)}26%,65%,83%,96%{transform:rotate(70deg)}}
+@keyframes glance{0%,18%,46%,100%{transform:translate(0)}21%,34%{transform:translateX(-14px)}38%,43%{transform:translateX(14px)}50%,76%{transform:translateY(-5px)}85%,95%{transform:translate(-8px,10px)}}
+@keyframes blink{0%,45%,53%,100%{transform:scaleY(1)}49%{transform:scaleY(.07)}}
+@keyframes drift{to{transform:translateX(-160px)}}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes s0{0%,100%{opacity:0}1%,15.66%{opacity:1}16.66%{opacity:0}}
+@keyframes s1{0%,100%{opacity:0}16.66%{opacity:0}17.66%,32.32%{opacity:1}33.32%{opacity:0}}
+@keyframes s2{0%,100%{opacity:0}33.32%{opacity:0}34.32%,48.980000000000004%{opacity:1}49.980000000000004%{opacity:0}}
+@keyframes s3{0%,100%{opacity:0}49.980000000000004%{opacity:0}50.980000000000004%,65.64%{opacity:1}66.64%{opacity:0}}
+@keyframes s4{0%,100%{opacity:0}66.64%{opacity:0}67.64%,82.3%{opacity:1}83.3%{opacity:0}}
+@keyframes s5{0%,100%{opacity:0}83.3%{opacity:0}84.3%,98.96000000000001%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+.bot,.hand,.look,.say{animation:act 18s ease-in-out infinite}
+.hand{animation-name:wave}.look{animation-name:glance}.eyes{animation:blink 3.3s infinite}
+.light{animation:pulse 2s infinite}.wave{animation:drift 8s ease-in-out infinite alternate}
+.s0{animation-name:s0}.s1{animation-name:s1}.s2{animation-name:s2}.s3{animation-name:s3}.s4{animation-name:s4}.s5{animation-name:s5}}
+</style><clipPath id="edge"><rect width="1080" height="400" rx="26"/></clipPath></defs>
+<g clip-path="url(#edge)"><rect width="1080" height="400" fill="url(#night)"/><rect x="640" width="440" height="400" fill="url(#dots)"/>
+<g class="wave" fill="none" stroke="url(#a)"><path opacity="0.16" d="M-10 330 C350 442 400 226 720 347 S1080 230 1280 352"/><path opacity="0.178" d="M-10 333 C350 439 400 231 720 349 S1080 236 1280 354"/><path opacity="0.196" d="M-10 336 C350 436 400 236 720 351 S1080 242 1280 356"/><path opacity="0.214" d="M-10 339 C350 433 400 241 720 353 S1080 248 1280 358"/><path opacity="0.23199999999999998" d="M-10 342 C350 430 400 246 720 355 S1080 254 1280 360"/><path opacity="0.25" d="M-10 345 C350 427 400 251 720 357 S1080 260 1280 362"/><path opacity="0.268" d="M-10 348 C350 424 400 256 720 359 S1080 266 1280 364"/><path opacity="0.28600000000000003" d="M-10 351 C350 421 400 261 720 361 S1080 272 1280 366"/><path opacity="0.304" d="M-10 354 C350 418 400 266 720 363 S1080 278 1280 368"/><path opacity="0.32199999999999995" d="M-10 357 C350 415 400 271 720 365 S1080 284 1280 370"/><path opacity="0.33999999999999997" d="M-10 360 C350 412 400 276 720 367 S1080 290 1280 372"/><path opacity="0.358" d="M-10 363 C350 409 400 281 720 369 S1080 296 1280 374"/><path opacity="0.376" d="M-10 366 C350 406 400 286 720 371 S1080 302 1280 376"/><path opacity="0.394" d="M-10 369 C350 403 400 291 720 373 S1080 308 1280 378"/><path opacity="0.41200000000000003" d="M-10 372 C350 400 400 296 720 375 S1080 314 1280 380"/><path opacity="0.42999999999999994" d="M-10 375 C350 397 400 301 720 377 S1080 320 1280 382"/><path opacity="0.44799999999999995" d="M-10 378 C350 394 400 306 720 379 S1080 326 1280 384"/><path opacity="0.46599999999999997" d="M-10 381 C350 391 400 311 720 381 S1080 332 1280 386"/><path opacity="0.484" d="M-10 384 C350 388 400 316 720 383 S1080 338 1280 388"/><path opacity="0.502" d="M-10 387 C350 385 400 321 720 385 S1080 344 1280 390"/><path opacity="0.52" d="M-10 390 C350 382 400 326 720 387 S1080 350 1280 392"/><path opacity="0.5379999999999999" d="M-10 393 C350 379 400 331 720 389 S1080 356 1280 394"/><path opacity="0.5559999999999999" d="M-10 396 C350 376 400 336 720 391 S1080 362 1280 396"/><path opacity="0.574" d="M-10 399 C350 373 400 341 720 393 S1080 368 1280 398"/><path opacity="0.592" d="M-10 402 C350 370 400 346 720 395 S1080 374 1280 400"/><path opacity="0.61" d="M-10 405 C350 367 400 351 720 397 S1080 380 1280 402"/><path opacity="0.628" d="M-10 408 C350 364 400 356 720 399 S1080 386 1280 404"/><path opacity="0.646" d="M-10 411 C350 361 400 361 720 401 S1080 392 1280 406"/><path opacity="0.664" d="M-10 414 C350 358 400 366 720 403 S1080 398 1280 408"/><path opacity="0.6819999999999999" d="M-10 417 C350 355 400 371 720 405 S1080 404 1280 410"/></g>
+<g transform="translate(48 72)"><circle r="6" class="light" fill="#53f6dd"/><text x="18" y="6" style="font: bold 16px monospace;letter-spacing:2px;fill:#72f5e4">OPEN TO SWE INTERNSHIPS</text>
+<text y="102" style="font-weight:800;font-size:66px;letter-spacing:-3px">Pruthviraj <tspan fill="url(#a)">Motade</tspan></text>
+<text y="150" font-size="25" fill="#e4e5ff">Software Engineering　/　Applied AI</text>
+<text y="214" style="font:20px monospace;fill:#b6abff">~/pruthvimotade <tspan fill="#62eafc">❯</tspan> <tspan fill="#fff">git push origin main</tspan><tspan class="light" fill="#ff79ac"> ▍</tspan></text></g>
+<path d="M756 23h220q22 0 22 22v16q0 21-22 21h-97l-17 14-10-14h-96q-22 0-22-21V45q0-22 22-22" fill="#f2edff"/>
+<text x="866" y="60" text-anchor="middle" class="say s0" opacity="1" style="font:bold 24px monospace;fill:#281958">Hi! I’m Byte.</text><text x="866" y="60" text-anchor="middle" class="say s1" opacity="0" style="font:bold 24px monospace;fill:#281958">Welcome in!</text><text x="866" y="60" text-anchor="middle" class="say s2" opacity="0" style="font:bold 24px monospace;fill:#281958">Hmm...</text><text x="866" y="60" text-anchor="middle" class="say s3" opacity="0" style="font:bold 24px monospace;fill:#281958">Watch this!</text><text x="866" y="60" text-anchor="middle" class="say s4" opacity="0" style="font:bold 24px monospace;fill:#281958">Nailed it.</text><text x="866" y="60" text-anchor="middle" class="say s5" opacity="0" style="font:bold 24px monospace;fill:#281958">Scroll down ↓</text>
+<ellipse cx="865" cy="347" rx="69" ry="7" fill="#111431"/><g transform="translate(0 80)"><g class="bot">
 <path d="M862 85V52" stroke="#c9c2ff" stroke-width="6"/><circle cx="862" cy="48" r="13" fill="#60ffdf" opacity=".2" class="light"/><circle cx="862" cy="48" r="7" fill="#60ffdf"/>
 <g class="hand" fill="url(#ice)"><path d="M912 204Q944 215 962 165" fill="none" stroke="#9a94f2" stroke-width="15"/><rect x="947" y="134" width="35" height="45" rx="17" transform="rotate(18 964 156)"/></g>
 <rect x="783" y="178" width="31" height="52" rx="15" fill="url(#ice)" transform="rotate(23 798 204)"/>
@@ -28,7 +55,6 @@ text{font-family:Menlo,Consolas,monospace;fill:#65f5d4}
 <text x="863" y="220" text-anchor="middle" font-size="24" style="fill:#342872;font-weight:bold">&lt;/&gt;</text>
 <rect x="777" y="71" width="172" height="109" rx="46" fill="url(#ice)"/>
 <rect x="790" y="84" width="146" height="81" rx="34" fill="#0b1029"/>
-<g class="eyes" fill="#65f5d4"><rect x="821" y="109" width="15" height="25" rx="8"/><rect x="888" y="109" width="15" height="25" rx="8"/></g>
-<path d="M851 137q12 14 24 0" fill="none" stroke="#65f5d4" stroke-width="5" stroke-linecap="round"/>
-<text x="962" y="83" font-size="22" transform="rotate(-9 962 83)">hi!</text>
-</g></svg>
+<g class="look"><g class="eyes" fill="#65f5d4"><rect x="821" y="109" width="15" height="25" rx="8"/><rect x="888" y="109" width="15" height="25" rx="8"/></g>
+<path d="M851 137q12 14 24 0" fill="none" stroke="#65f5d4" stroke-width="5" stroke-linecap="round"/></g>
+</g></g></g></svg>
